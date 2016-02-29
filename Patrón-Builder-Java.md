@@ -46,6 +46,6 @@ ______________
 ___
 #### <i class="icon-upload"></i> UML Diagrama
 
-![](https://es.wikipedia.org/wiki/Builder_(patr%C3%B3n_de_dise%C3%B1o)#/media/File:Builder_UML_class_diagram.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/f/f3/Builder_UML_class_diagram.svg)
 
 ______
