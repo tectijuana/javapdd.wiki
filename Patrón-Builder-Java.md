@@ -2,8 +2,8 @@ Patrón Builder Java!
 ===================
 
 
-Builder
-: Permite separar la construcción de objetos complejos de su implementación de modo que un cliente pueda crear estos objetos complejos con implementaciones diferentes.
+**Builder**
+>-Permite separar la construcción de objetos complejos de su implementación de modo que un cliente pueda crear estos objetos complejos con implementaciones diferentes.
 
 ### <i class="icon-file"></i> Descripción
 El objetivo del patrón Builder es abstraer la construcción de objetos complejos de su implementación, de modo que un cliente pueda crear objetos complejos sin tener que preocuparse de las diferencias en su implantación.
@@ -47,5 +47,5 @@ ___
 #### <i class="icon-upload"></i> UML Diagrama
 
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f3/Builder_UML_class_diagram.svg)
-
+Diagrama UML de Patrón Builder.
 ______
