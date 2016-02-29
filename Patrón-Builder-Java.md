@@ -47,5 +47,5 @@ ___
 #### <i class="icon-upload"></i> UML Diagrama
 
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f3/Builder_UML_class_diagram.svg)
-Diagrama UML de Patrón Builder.
+Diagrama UML del Patrón Builder.
 ______
