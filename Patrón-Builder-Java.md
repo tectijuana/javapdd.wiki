@@ -5,12 +5,12 @@ Patrón Builder Java!
 **Builder**
 >- Permite separar la construcción de objetos complejos de su implementación de modo que un cliente pueda crear estos objetos complejos con implementaciones diferentes.
 
-# <i class="icon-file"></i> Descripción
+### <i class="icon-file"></i> Descripción
 >- El objetivo del patrón Builder es abstraer la construcción de objetos complejos de su implementación, de modo que un cliente pueda crear objetos complejos sin tener que preocuparse de las diferencias en su implantación.
 
 ____________
 
-**Participantes: **
+### <i class="icon-file"></i> Participantes:
 >- Los participantes del patrón son los siguientes:
 
 > - **ConstructorAbstracto** (ConstructorDocumentaciónVehículo) es la clase que define la firma de los métodos que construyen las distintas partes del producto así como la firma del método que permite obtener el producto, una vez construido.
