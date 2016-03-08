@@ -1,6 +1,8 @@
 ## 
 Es un patrón de diseño que define un objeto que hace de procesador central, coordinando las relaciones con sus asociados o participantes. Permite tener una interaccion entre los objetos formando asi una estructura compleja con muchas conexiones para los distintos objetos, en un caso extremo cada patron puede reconocer a los demas objetos. Para evitar que esto suceda este patron encapsula el comportamiento de todo un conjunto de objetos en un solo objeto.
 
+***
+
 ### Usar el patron Mediator cuando: 
 * Un conjunto grande de objetos se comunica de una forma bien definida, pero compleja 
 * Reutilizar un objeto se hace dificil porque se relaciona con muchos objetos
@@ -8,3 +10,9 @@ Es un patrón de diseño que define un objeto que hace de procesador central, co
 
 Para afirmar este patron unicamente se debe utilizar en casos de que se requiera un procesador central en vez de que cada objeto tenga que conocer la implementacion de otro.
 > _Imaginemos un aeropuerto: ¿Que pasaria si no tuviese una torre de control y los aviones que deban aterrizar/despegar se tiene que poner todos de acuerdo para hacerlo. Contando que cada avion debe conocer los detalles de los otros aviones. Para evitar esto se usa la torre de control que sincroniza el funcionamiento de un aeropuerto. **Esta torre podemos apreciarla como mediador entre los aviones**_
+
+
+
+***
+## Diagrama UML 
+![](https://lh6.googleusercontent.com/ncM1VsUkV5iq1TOo0MtG3x5Z5Fcf5R3AmNayA8bHj3giiYnqoTGMKSv18A8cihfwhVm-jRf9EY5F3xL8OZEbIsTnCZNaSHHmZbDiX3NxT0ZJKpZmUTg)
