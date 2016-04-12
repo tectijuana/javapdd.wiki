@@ -4,13 +4,13 @@ El patrón Composite nos permite construir objetos complejos partiendo de otros 
 
 También se puede usar este patrón para tratar a todos los componentes de la estructura en árbol para, mediante una interfaz o superclase, establecer unas reglas de comportamiento que nos permitan tratar a todos los elementos de la misma manera.
 
-## Intensión del patrón
+# Intensión del patrón
 
 * Componer objetos en estructuras de árbol para representar jerarquías totales o parciales. El patrón Composite permite a los clientes tratar objetos individuales y compuestos de manera uniforme.
 
 * Composición recursiva. "Los directorios contienen entradas y cada una de ellas puede ser un directorio"
 
-## Aplicaciones
+# Aplicaciones
 
 Utilícese el patrón Composite para:
 
