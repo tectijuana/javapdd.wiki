@@ -10,5 +10,13 @@ También se puede usar este patrón para tratar a todos los componentes de la es
 
 * Composición recursiva. "Los directorios contienen entradas y cada una de ellas puede ser un directorio"
 
+## Aplicaciones
+
+Utilícese el patrón Composite para:
+
+*   Representar jerarquías de parte-todo.
+
+*  Que los clientes traten por igual los objetos individuales y los compuestos.
+
 http://www.seas.es/blog/informatica/patrones-de-diseno-en-java-patron-composite/
 http://programacionsolida.com.ar/2012/03/patrones-de-diseno-estructurales.html
