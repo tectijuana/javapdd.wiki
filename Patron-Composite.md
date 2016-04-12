@@ -10,6 +10,14 @@ También se puede usar este patrón para tratar a todos los componentes de la es
 
 * Composición recursiva. "Los directorios contienen entradas y cada una de ellas puede ser un directorio"
 
+### Ventajas
+
+* Permite jerarquías de objetos tan complejas como se quiera. Allá donde el cliente espere un objeto primitivo, podrá recibir un compuesto y no se dará cuenta.
+
+* Simplifica el cliente. Al eliminar el código para distinguir entre unos y otros.
+
+* Se pueden añadir nuevos componentes fácilmente.
+
 ### Aplicaciones
 
 Utilícese el patrón Composite para:
@@ -20,3 +28,4 @@ Utilícese el patrón Composite para:
 
 http://www.seas.es/blog/informatica/patrones-de-diseno-en-java-patron-composite/
 http://programacionsolida.com.ar/2012/03/patrones-de-diseno-estructurales.html
+http://rootear.com/desarrollo/patron-composite
