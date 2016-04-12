@@ -18,6 +18,10 @@ También se puede usar este patrón para tratar a todos los componentes de la es
 
 * Se pueden añadir nuevos componentes fácilmente.
 
+###Desventajas
+
+Podría hacer el diseño demasiado general, especialmente cuando queremos restringir los componentes que pueden formar parte de un compuesto determinado.
+
 ### Aplicaciones
 
 Utilícese el patrón Composite para:
