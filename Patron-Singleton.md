@@ -1,7 +1,7 @@
 ### Patron Singleton
 <p>
 
-es un patrón de diseño diseñado para restringir la creación de objetos pertenecientes a una clase o el valor de un tipo a un único objeto.
+Es un patrón de diseño diseñado para restringir la creación de objetos pertenecientes a una clase o el valor de un tipo a un único objeto.
 
 </p>
 
