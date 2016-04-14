@@ -12,13 +12,13 @@ Patrón Builder Java!
 #### <i class="icon-file"></i> Participantes:
 >- Los participantes del patrón son los siguientes:
 
-> - **ConstructorAbstracto** (ConstructorDocumentaciónVehículo) es la clase que define la firma de los métodos que construyen las distintas partes del producto así como la firma del método que permite obtener el producto, una vez construido.
+> - **ConstructorAbstracto** Es la clase que define la firma de los métodos que construyen las distintas partes del producto así como la firma del método que permite obtener el producto, una vez construido.
 
-> - **ConstructorConcreto** (ConstructorDocumentaciónVehículoHtml y ConstructorDocumentaciónVehículoPdf) es la clase concreta que implementa los métodos del constructor abstracto.
+> - **ConstructorConcreto** Es la clase concreta que implementa los métodos del constructor abstracto.
  
-> - **Producto** (Documentación) es la clase que define el producto. Puede ser abstracta y poseer varias subclases concretas (DocumentaciónHtml y DocumentaciónPdf) en caso de implementaciones diferentes.
+> - **Producto** Es la clase que define el producto. Puede ser abstracta y poseer varias subclases concretas en caso de implementaciones diferentes.
  
-> - **Director** es la clase encargada de construir el producto a partir de la interfaz del constructor abstracto.
+> - **Director** Es la clase encargada de construir el producto a partir de la interfaz del constructor abstracto.
 _______________
 
 ####<i class="icon-pencil"></i> Ventajas
