@@ -50,5 +50,5 @@ ___
 Diagrama UML del Patrón Builder.
 ______
 
-#### Link de Heroku: https://builder-java.herokuapp.com/
-####                 https://builder-java.herokuapp.com/builder
+#### Link de Heroku Información: https://builder-java.herokuapp.com/
+#### Link de Heroku Programa: https://builder-java.herokuapp.com/builder
