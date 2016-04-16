@@ -19,7 +19,10 @@ Para afirmar este patron unicamente se debe utilizar en casos de que se requiera
 
 
 **Mediator:**define una interface para comunicarse con los objetos colegas.
+
 **Mediator_Concreto:**Implementa la interface y define como los colegas se comunican entre ellos. Ademas los conoce y mantiene, con lo cual hace un procesador centrar de cada uno de ellos.
+
 **Colleague:** Define el comportamiento que debe implementar cada colega para poder comunicarse el mediador de una manera estandarizada para todos.
+
 **Colleague_Concreto:** Cada colega conoce su mediador, y lo usa para comunicarse con otros colegas.
 Los colegas envian y reciben requerimientos de un objeto mediador. El mediador gestiona cada mensaje y se lo comunica a otro colega en caso de ser necesario 
