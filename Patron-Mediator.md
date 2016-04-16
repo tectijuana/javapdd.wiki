@@ -37,6 +37,6 @@ Los colegas envian y reciben requerimientos de un objeto mediador. El mediador g
 Sabemos que el patrón Mediator introduce un objeto para mediar la comunicación entre "colegas". Algunas veces el objeto Mediador implementa operaciones simplemente para enviarlas o otros objetos; otras veces pasa una referencia a él mismo y por consiguiente utiliza la verdadera delegación.
 Entre los colegas puede existir dos tipos de dependencias:
 
-1. Un tipo de dependencia requiere un objeto para conseguir la aprobacion de otros objetos antes de hacer tipos especificos en el cambio de estado.
+> 1. Un tipo de dependencia requiere un objeto para conseguir la aprobacion de otros objetos antes de hacer tipos especificos en el cambio de estado.
 
 2. El otro tipo requiere un objeto para notificar a otros objetos despues de que este ha hecho un tipo especifico de cambios de estado.
