@@ -32,3 +32,9 @@ Los colegas envian y reciben requerimientos de un objeto mediador. El mediador g
 * _Simplifica la comunicacion entre objetos_: aquellos objetos que se comunican de la forma de "muchos a muchos" se pueden remplazar por la forma "uno a muchos" la cual es menos compleja y mas elegante.
 * Clarifica los objetos a como se relacionan en el sistema 
 * _Centraliza el control _: el patron Mediator es el que se encarga de comunicar a los colegas, esto puede ser complejo.
+
+### Temas a tener en cuenta
+Sabemos que el patrón Mediator introduce un objeto para mediar la comunicación entre "colegas". Algunas veces el objeto Mediador implementa operaciones simplemente para enviarlas o otros objetos; otras veces pasa una referencia a él mismo y por consiguiente utiliza la verdadera delegación.
+Entre los colegas puede existir dos tipos de dependencias:
+1. Un tipo de dependencia requiere un objeto para conseguir la aprobacion de otros objetos antes de hacer tipos especificos en el cambio de estado.
+1. El otro tipo requiere un objeto para notificar a otros objetos despues de que este ha hecho un tipo especifico de cambios de estado.
