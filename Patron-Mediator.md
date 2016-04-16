@@ -26,3 +26,9 @@ Para afirmar este patron unicamente se debe utilizar en casos de que se requiera
 
 **Colleague_Concreto:** Cada colega conoce su mediador, y lo usa para comunicarse con otros colegas.
 Los colegas envian y reciben requerimientos de un objeto mediador. El mediador gestiona cada mensaje y se lo comunica a otro colega en caso de ser necesario 
+
+### Consecuencias 
+* _Desacopla a los colegas_: el patron Mediator promueve bajar el acoplamiento entre colegas.
+* _Simplifica la comunicacion entre objetos_: aquellos objetos que se comunican de la forma de "muchos a muchos" se pueden remplazar por la forma "uno a muchos" la cual es menos compleja y mas elegante.
+* Clarifica los objetos a como se relacionan en el sistema 
+* _Centraliza el control _: el patron Mediator es el que se encarga de comunicar a los colegas, esto puede ser complejo.
