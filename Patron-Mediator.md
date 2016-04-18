@@ -30,8 +30,9 @@ Los colegas envian y reciben requerimientos de un objeto mediador. El mediador g
 ### Consecuencias 
 * _Desacopla a los colegas_: el patron Mediator promueve bajar el acoplamiento entre colegas.
 * _Simplifica la comunicacion entre objetos_: aquellos objetos que se comunican de la forma de "muchos a muchos" se pueden remplazar por la forma "uno a muchos" la cual es menos compleja y mas elegante.
-* Clarifica los objetos a como se relacionan en el sistema 
+* _Clarifica los objetos a como se relacionan en el sistema 
 * _Centraliza el control _: el patron Mediator es el que se encarga de comunicar a los colegas, esto puede ser complejo.
+* _Reduce herencia_: Con una subclase llamada Mediador cambiamos el comportamiento, que de otra manera estaría distribuido en varios objetos.
 
 ### Temas a tener en cuenta
 Sabemos que el patrón Mediator introduce un objeto para mediar la comunicación entre "colegas". Algunas veces el objeto Mediador implementa operaciones simplemente para enviarlas o otros objetos; otras veces pasa una referencia a él mismo y por consiguiente utiliza la verdadera delegación.
@@ -43,6 +44,12 @@ Entre los colegas puede existir dos tipos de dependencias:
 
 Ambos tipos de dependencias son manejadas de un modo similar. Las instancias de Colega1, Colega2, .... están asociadas con un objeto mediator. Cuando ellos quieren conseguir la aprobación anterior para un cambio de estado, llaman a un método del objeto Mediator. El método del objeto Mediator realiza cuidadoso el resto.
 Pero hay que tener en cuenta lo siguiente con respecto al mediador: Poner toda la dependencia de la lógica para un conjunto de objetos relacionados en un lugar puede hacer incomprensible la dependencia lógica fácilmente. Si la clase Mediator llega a ser demasiado grande, entonces dividirlo en piezas más pequeñas puede hacerlo más comprensible. 
+
+### Usos Conocidos
+El Mediator es comúnmente usado en el desarrollo de aplicaciones que poseen varios componentes dentro de las interfaces gráficas que poseen.
+También aparece otra aplicación en el framework de dibujo Unidraw
+
+![](https://www.google.com.mx/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiMrezinpnMAhVE1WMKHWe0Aj0QjRwIBw&url=http%3A%2F%2Fprogramacionsolida.com.ar%2F2012%2F05%2Fpatrones-de-diseno-de-comportamiento_31.html&psig=AFQjCNHiXmQZXIq-MOowX_XP79zCJyZGFA&ust=1461105064771559)
 
 ## **Patron Mediator en Heroku**
 <h4><a href="http://mediator-pdd.herokuapp.com/mediator" target=_blank>Mediator HEROKU</a></h4>
