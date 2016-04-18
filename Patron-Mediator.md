@@ -70,3 +70,8 @@ El ejemplo mediador es un patrón que ya se utiliza en muchas aplicaciones. Uno 
 La aplicación de chat es otro ejemplo del patrón de mediador. En una aplicación de chat que podemos tener varios participantes. No es una buena idea para conectar cada participante a todos los demás porque el número de conexiones sería muy alto, no habría problemas técnicos debido a proxys y cortafuegos, etc .... La solución más adecuada es tener un centro donde todos los participantes se conectarán; este centro es sólo la clase mediador.
 ## **Patron Mediator en Heroku**
 <h4><a href="http://mediator-pdd.herokuapp.com/mediator" target=_blank>Mediator HEROKU</a></h4>
+
+
+###Conclusión
+
+El Mediator se usa para toma el papel de un hub o router y facilita la comunicación entre muchas clases . Una similitud se puede hacer con los sistemas de bases de datos . El mediador transformar una difícil de implementar relación de muchos a muchos , donde cada uno de llamadas tiene que comunicarse con cada otra clase , en 2 relaciones , fácil de implementar, de muchos a uno y uno a muchos , donde la comunicación es manejada por la clase mediador .
