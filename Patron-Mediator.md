@@ -51,5 +51,15 @@ También aparece otra aplicación en el framework de dibujo Unidraw
 
 ![](http://3.bp.blogspot.com/-iqjKDGCEblE/T8Q6LzpMb-I/AAAAAAAAAk4/407Y6fqj9To/s1600/Mediator_example.gif)
 
+
+### Ejemplos:
+
+>Ejemplo 1 - Bibliotecas GUI
+
+El ejemplo mediador es un patrón que ya se utiliza en muchas aplicaciones. Uno de los ejemplos es representada por las clases de diálogo en los marcos de las aplicaciones GUI. Una ventana de diálogo es una colección de controles gráficos y no gráficos. La clase de diálogo proporciona el mecanismo para facilitar la interacción entre los controles. Por ejemplo, cuando un nuevo valor se selecciona de un objeto ComboBox una etiqueta tiene que mostrar un nuevo valor. Tanto el cuadro combinado y la etiqueta no son conscientes de la otra estructura y toda la interacción es administrada por el objeto de diálogo. Cada control no tiene conocimiento de la existencia de otros controles.
+
+>Ejemplo 2 - aplicación de chat
+
+La aplicación de chat es otro ejemplo del patrón de mediador. En una aplicación de chat que podemos tener varios participantes. No es una buena idea para conectar cada participante a todos los demás porque el número de conexiones sería muy alto, no habría problemas técnicos debido a proxys y cortafuegos, etc .... La solución más adecuada es tener un centro donde todos los participantes se conectarán; este centro es sólo la clase mediador.
 ## **Patron Mediator en Heroku**
 <h4><a href="http://mediator-pdd.herokuapp.com/mediator" target=_blank>Mediator HEROKU</a></h4>
