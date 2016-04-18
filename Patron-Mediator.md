@@ -28,11 +28,18 @@ Para afirmar este patron unicamente se debe utilizar en casos de que se requiera
 Los colegas envian y reciben requerimientos de un objeto mediador. El mediador gestiona cada mensaje y se lo comunica a otro colega en caso de ser necesario 
 
 ### Consecuencias 
+> Ventajas.
+
 * _Desacopla a los colegas_: el patron Mediator promueve bajar el acoplamiento entre colegas.
 * _Simplifica la comunicacion entre objetos_: aquellos objetos que se comunican de la forma de "muchos a muchos" se pueden remplazar por la forma "uno a muchos" la cual es menos compleja y mas elegante.
 * _Clarifica los objetos a como se relacionan en el sistema 
 * _Centraliza el control _: el patron Mediator es el que se encarga de comunicar a los colegas, esto puede ser complejo.
 * _Reduce herencia_: Con una subclase llamada Mediador cambiamos el comportamiento, que de otra manera estaría distribuido en varios objetos.
+
+> Desventajas.
+
+
+* _Complejidad_: En la práctica los mediadores tiende a ser más complejo y complejo. Una buena práctica es tomar cuidado para que las clases de mediadores responsables únicamente de la parte de comunicación . Por ejemplo al aplicar las distintas pantallas de la clase la pantalla no debe contener código que no es una parte de las operaciones de la pantalla hay que poner en algunas otras clases .
 
 ### Temas a tener en cuenta
 Sabemos que el patrón Mediator introduce un objeto para mediar la comunicación entre "colegas". Algunas veces el objeto Mediador implementa operaciones simplemente para enviarlas o otros objetos; otras veces pasa una referencia a él mismo y por consiguiente utiliza la verdadera delegación.
