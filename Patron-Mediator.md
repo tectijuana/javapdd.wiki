@@ -49,7 +49,7 @@ Pero hay que tener en cuenta lo siguiente con respecto al mediador: Poner toda l
 El Mediator es comúnmente usado en el desarrollo de aplicaciones que poseen varios componentes dentro de las interfaces gráficas que poseen.
 También aparece otra aplicación en el framework de dibujo Unidraw
 
-![](https://www.google.com.mx/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiMrezinpnMAhVE1WMKHWe0Aj0QjRwIBw&url=http%3A%2F%2Fprogramacionsolida.com.ar%2F2012%2F05%2Fpatrones-de-diseno-de-comportamiento_31.html&psig=AFQjCNHiXmQZXIq-MOowX_XP79zCJyZGFA&ust=1461105064771559)
+![](http://3.bp.blogspot.com/-iqjKDGCEblE/T8Q6LzpMb-I/AAAAAAAAAk4/407Y6fqj9To/s1600/Mediator_example.gif)
 
 ## **Patron Mediator en Heroku**
 <h4><a href="http://mediator-pdd.herokuapp.com/mediator" target=_blank>Mediator HEROKU</a></h4>
