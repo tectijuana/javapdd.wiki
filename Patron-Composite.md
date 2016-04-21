@@ -31,66 +31,66 @@ Utilícese el patrón Composite para:
 *  Que los clientes traten por igual los objetos individuales y los compuestos.
 
 ## Programa
-<i class="icon-refresh"></i> `public abstract class Empresa`
-` {`
-` protected static double costeUnitarioVehiculo = 5.0;`
+<i class="icon-refresh"></i> public abstract class Empresa
+ {
+ protected static double costeUnitarioVehiculo = 5.0;
 
-` protected int nVehiculos;`
+ protected int nVehiculos;
 
-` public void agregaVehiculo()`
-`   {`
-`     nVehiculos = nVehiculos + 1;`
-`   }`
-` public abstract double calculaCosteMantenimiento();`
-` public abstract boolean agregaFilial(Empresa filial);`
-` }`
+ public void agregaVehiculo()
+   {
+     nVehiculos = nVehiculos + 1;
+   }
+ public abstract double calculaCosteMantenimiento();
+ public abstract boolean agregaFilial(Empresa filial);
+ }
 
-` public class EmpresaSinFilial extends Empresa`
-`  {`
-`     public boolean agregaFilial(Empresa filial)`
-`  {`
-`    return false;`
-`  }`
-`    public double calculaCosteMantenimiento()`
-`    {`
-`     return nVehiculos * costeUnitarioVehiculo;`
-`    }`
-` }`
+public class EmpresaSinFilial extends Empresa
+  {
+     public boolean agregaFilial(Empresa filial)
+  {
+    return false;
+  }
+    public double calculaCosteMantenimiento()
+    {
+     return nVehiculos * costeUnitarioVehiculo;
+    }
+ }
 
-` import java.util.*;`
-` public class EmpresaMadre extends Empresa`
-` {`
-`     protected List<Empresa> filiales =`
-`    new ArrayList<Empresa>();`
-`     public boolean agregaFilial(Empresa filial)`
-`   {`
-`     return filiales.add(filial);`
-`    }`
-`    public double calculaCosteMantenimiento()`
-`    {`
-`       double coste = 0.0;`
-`       for (Empresa filial: filiales)`
-`      coste = coste + filial.calculaCosteMantenimiento();`
-`       return coste + nVehiculos * costeUnitarioVehiculo;`
-`     }`
-`  }`
-` public class Usuario`
-`    {`
-`     public static void main(String[] args)`
-`     { `
-`      Empresa empresa1 = new EmpresaSinFilial();`
-`      empresa1.agregaVehiculo();`
-`      Empresa empresa2 = new EmpresaSinFilial();`
-`      empresa2.agregaVehiculo();`
-`      empresa2.agregaVehiculo();`
-`      Empresa grupo = new EmpresaMadre();`
-`      grupo.agregaFilial(empresa1);`
-`      grupo.agregaFilial(empresa2);`
-`      grupo.agregaVehiculo();`
-    `System.out.println("Coste de mantenimiento total del grupo: " + grupo.calculaCosteMantenimiento());`
+ import java.util.*;
+ public class EmpresaMadre extends Empresa
+ {
+     protected List<Empresa> filiales =
+    new ArrayList<Empresa>();
+     public boolean agregaFilial(Empresa filial)
+   {
+     return filiales.add(filial);
+    }
+    public double calculaCosteMantenimiento()
+    {
+       double coste = 0.0;
+       for (Empresa filial: filiales)
+      coste = coste + filial.calculaCosteMantenimiento();
+       return coste + nVehiculos * costeUnitarioVehiculo;
+     }
+  }
+ public class Usuario
+    {
+     public static void main(String[] args)
+     { 
+      Empresa empresa1 = new EmpresaSinFilial();
+      empresa1.agregaVehiculo();
+      Empresa empresa2 = new EmpresaSinFilial();
+      empresa2.agregaVehiculo();
+      empresa2.agregaVehiculo();
+      Empresa grupo = new EmpresaMadre();
+      grupo.agregaFilial(empresa1);
+      grupo.agregaFilial(empresa2);
+      grupo.agregaVehiculo();
+    System.out.println("Coste de mantenimiento total del grupo: " + grupo.calculaCosteMantenimiento());
 
-   `}`
- `}`
+   }
+ }
 http://www.seas.es/blog/informatica/patrones-de-diseno-en-java-patron-composite/
 http://programacionsolida.com.ar/2012/03/patrones-de-diseno-estructurales.html
 http://rootear.com/desarrollo/patron-composite
