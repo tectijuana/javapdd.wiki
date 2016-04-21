@@ -33,9 +33,10 @@ Utilícese el patrón Composite para:
 ## Programa
 `public abstract class Empresa`
 ` {`
-
 ` protected static double costeUnitarioVehiculo = 5.0;`
+
 ` protected int nVehiculos;`
+
 ` public void agregaVehiculo()`
 `   {`
 `     nVehiculos = nVehiculos + 1;`
