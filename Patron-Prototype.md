@@ -123,18 +123,16 @@ CODIGO EJEMPLO:
       } catch (Exception e) {
         attributes.put("message", "There was an error: " + e);
         return new ModelAndView(attributes, "error.ftl");
-      } finally {
+        } finally {
         if (connection != null) try{connection.close();} catch(SQLException e){}
+        }
+      }, new FreeMarkerEngine());
+
       }
-    }, new FreeMarkerEngine());
 
-  }
+     static void paint (Shape s) {
+     s.draw ();
+      }
 
-
-
-    static void paint (Shape s) {
-    s.draw ();
      }
-
-    }
 
