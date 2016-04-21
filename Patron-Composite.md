@@ -31,7 +31,7 @@ Utilícese el patrón Composite para:
 *  Que los clientes traten por igual los objetos individuales y los compuestos.
 
 ## Programa
-`public abstract class Empresa`
+####`public abstract class Empresa`
 ` {`
 ` protected static double costeUnitarioVehiculo = 5.0;`
 
