@@ -4,7 +4,6 @@ El patrón Command tiene como objetivo transformar una solicitud en un objeto, f
 
 
 
-El patrón Command resuelve este problema transformando la solicitud en un objeto cuyos atributos van a contener los parámetros así como el conjunto de objetos sobre los que la solicitud va a ser aplicada. Esto hace posible anular o restablecer una solicitud de rebaja.
 ### **El patrón se utiliza en los casos siguientes:**
 
 * Un objeto debe configurarse para realizar un procesamiento concreto. En el caso del patrón Command, es el solicitante el que se configura mediante una solicitud que contiene la descripción de un procesamiento a realizar sobre uno o varios receptores;
