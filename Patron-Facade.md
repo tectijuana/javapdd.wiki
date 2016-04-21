@@ -9,7 +9,7 @@ Este patrón busca reducir al mínimo la comunicación y dependencias entre subs
 *     Se quiera dividir los sistemas en niveles: las fachadas serían el punto de entrada a cada nivel. Facade puede ser utilizado a nivel aplicación.
 
 **Diagrama UML**
-https://o3xajq-sn3302.files.1drv.com/y3mWxbubzEf9eMxnpdEZ2TqhZ_YZ3avmF7NrnuWH3vh_DgQwr3IwnaNXCnD1VO8bDq0HNJ080An_YR-E41bEdFLDUDrJa-iT6IRHu6FXrwZFRpyj1VFD_SLdmqEYN9eJtK0v3YgOzw7vqFkUdx0qIzlvRvn1wmP1lh4Hb1KWB8MWfQ?width=509&height=245&cropmode=none
+<img src="https://o3xajq-sn3302.files.1drv.com/y3mWxbubzEf9eMxnpdEZ2TqhZ_YZ3avmF7NrnuWH3vh_DgQwr3IwnaNXCnD1VO8bDq0HNJ080An_YR-E41bEdFLDUDrJa-iT6IRHu6FXrwZFRpyj1VFD_SLdmqEYN9eJtK0v3YgOzw7vqFkUdx0qIzlvRvn1wmP1lh4Hb1KWB8MWfQ?width=509&height=245&cropmode=none" width="509" height="245" />
 
 **Diferencias entre la comunicacion con el subsistema y facade.**
 **Facade:**  conoce cuales clases del subsistema son responsables de una petición.
