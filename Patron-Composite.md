@@ -31,19 +31,11 @@ Utilícese el patrón Composite para:
 *  Que los clientes traten por igual los objetos individuales y los compuestos.
 
 ## Programa
-<i class="icon-refresh"></i> public abstract class Empresa
- {
- protected static double costeUnitarioVehiculo = 5.0;
-
- protected int nVehiculos;
-
- public void agregaVehiculo()
-   {
-     nVehiculos = nVehiculos + 1;
-   }
- public abstract double calculaCosteMantenimiento();
- public abstract boolean agregaFilial(Empresa filial);
- }
+`public abstract class Empresa{protected static double costeUnitarioVehiculo = 5.0;protected int nVehiculos;`
+`public void agregaVehiculo(){nVehiculos = nVehiculos + 1;}`
+ `public abstract double calculaCosteMantenimiento();`
+ `public abstract boolean agregaFilial(Empresa filial);`
+ `}`
 
 public class EmpresaSinFilial extends Empresa
   {
