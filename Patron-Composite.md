@@ -31,47 +31,47 @@ Utilícese el patrón Composite para:
 *  Que los clientes traten por igual los objetos individuales y los compuestos.
 
 ## Programa
-`* * * public abstract class Empresa`
-`* * * {`
-`* * * protected static double costeUnitarioVehiculo = 5.0;`
-`* * * protected int nVehiculos;`
-`* * * public void agregaVehiculo()`
-`* * *   {`
-`* * *     nVehiculos = nVehiculos + 1;`
-`* * *   }`
-`* * * public abstract double calculaCosteMantenimiento();`
-`* * * public abstract boolean agregaFilial(Empresa filial);`
-`* * * }`
+`public abstract class Empresa`
+` {`
+` protected static double costeUnitarioVehiculo = 5.0;`
+` protected int nVehiculos;`
+` public void agregaVehiculo()`
+`   {`
+`     nVehiculos = nVehiculos + 1;`
+`   }`
+` public abstract double calculaCosteMantenimiento();`
+` public abstract boolean agregaFilial(Empresa filial);`
+` }`
 
-`* * * public class EmpresaSinFilial extends Empresa`
-`* * *   {`
-`* * *     public boolean agregaFilial(Empresa filial)`
-`* * *   {`
-`* * *    return false;`
-`* * * }`
-`* * *    public double calculaCosteMantenimiento()`
-`* * *    {`
-`* * *     return nVehiculos * costeUnitarioVehiculo;`
-`* * *    }`
-`* * * }`
+` public class EmpresaSinFilial extends Empresa`
+`  {`
+`     public boolean agregaFilial(Empresa filial)`
+`  {`
+`    return false;`
+`  }`
+`    public double calculaCosteMantenimiento()`
+`    {`
+`     return nVehiculos * costeUnitarioVehiculo;`
+`    }`
+` }`
 
-`* * * import java.util.*;`
-`* * * public class EmpresaMadre extends Empresa`
-`* * * {`
-`* * *     protected List<Empresa> filiales =`
-`* * *     new ArrayList<Empresa>();`
-`* * *     public boolean agregaFilial(Empresa filial)`
-`* * *    {`
-`* * *     return filiales.add(filial);`
-`* * *    }`
-`* * *    public double calculaCosteMantenimiento()`
-`* * *    {`
-`* * *       double coste = 0.0;`
-`* * *       for (Empresa filial: filiales)`
-`* * *       coste = coste + filial.calculaCosteMantenimiento();`
-`* * *       return coste + nVehiculos * costeUnitarioVehiculo;`
-`* * *     }`
-`* * *  }`
+` import java.util.*;`
+` public class EmpresaMadre extends Empresa`
+` {`
+`     protected List<Empresa> filiales =`
+`    new ArrayList<Empresa>();`
+`     public boolean agregaFilial(Empresa filial)`
+`   {`
+`     return filiales.add(filial);`
+`    }`
+`    public double calculaCosteMantenimiento()`
+`    {`
+`       double coste = 0.0;`
+`       for (Empresa filial: filiales)`
+`      coste = coste + filial.calculaCosteMantenimiento();`
+`       return coste + nVehiculos * costeUnitarioVehiculo;`
+`     }`
+`  }`
 `* * * public class Usuario`
 `* * *     {`
 `* * *     public static void main(String[] args)`
