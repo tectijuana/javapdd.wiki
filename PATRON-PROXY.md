@@ -9,3 +9,9 @@ Este patrón es ampliamente utilizado en frameworks cómo Hibernate o Spring AOP
 
 En este patrón se identifica una interfaz Subject, un objeto RealSubject que es el objeto al que se accede a través del Proxy. El objeto Proxy mantiene una referencia al objeto RealSubject y controla el acceso a sus métodos, intruciendo las capacidades adicionales que fuesen necesarias. Tanto la clase RealSubject como la clase Proxy implementan la interfaz Subject.
 
+### Dominios De Aplicación
+Los proxys son muy útiles en programación orientada a objetos. Existen distintos tipos de proxy. Vamos a ilustrar tres: 
+• Proxy virtual: permite crear un objeto de tamaño importante en el momento adecuado. 
+• Proxy remoto: permite acceder a un objeto ejecutándose en otro entorno. Este tipo de proxy se implementa en sistemas de objetos remotos (CORBA, Java RMI). 
+• Proxy de protección: permite securizar el acceso a un objeto, por ejemplo mediante técnicas de autenticación.
+
