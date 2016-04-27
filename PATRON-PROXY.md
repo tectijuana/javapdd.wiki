@@ -11,7 +11,10 @@ En este patrón se identifica una interfaz Subject, un objeto RealSubject que es
 
 ### Dominios De Aplicación
 Los proxys son muy útiles en programación orientada a objetos. Existen distintos tipos de proxy. Vamos a ilustrar tres: 
-• Proxy virtual: permite crear un objeto de tamaño importante en el momento adecuado. 
-• Proxy remoto: permite acceder a un objeto ejecutándose en otro entorno. Este tipo de proxy se implementa en sistemas de objetos remotos (CORBA, Java RMI). 
-• Proxy de protección: permite securizar el acceso a un objeto, por ejemplo mediante técnicas de autenticación.
+
+-Proxy virtual: permite crear un objeto de tamaño importante en el momento adecuado. 
+
+-Proxy remoto: permite acceder a un objeto ejecutándose en otro entorno. Este tipo de proxy se implementa en sistemas de objetos remotos (CORBA, Java RMI). 
+
+-Proxy de protección: permite securizar el acceso a un objeto, por ejemplo mediante técnicas de autenticación.
 
