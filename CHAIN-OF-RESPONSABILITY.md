@@ -24,6 +24,16 @@ la cadena de responsabilidad. La solicitud de la descripción se transmite a
 lo largo de la cadena hasta que un objeto pueda procesarla y enviar la 
 descripción.
 
+#Dominios de aplicación
+
+El patrón se utiliza en los casos siguientes: 
+
+ • Una cadena de objetos gestiona una solicitud según un orden que se 
+define dinámicamente. 
+
+ • La forma en que una cadena de objetos gestiona una solicitud no tiene 
+por qué conocerse en sus clientes.
+
 #Ejemplo Programa JAVA
 
 https://patronchain.herokuapp.com/
