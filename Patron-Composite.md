@@ -31,18 +31,15 @@ Utilícese el patrón Composite para:
 *  Que los clientes traten por igual los objetos individuales y los compuestos.
 
 ______________
-#### <i class="icon-refresh"></i> Un poco de código
-	/** "Abstract Builder" */
-	abstract class PizzaBuilder {
-	    protected Pizza pizza;
- 
-	    public Pizza getPizza() { return pizza; }
-		public void crearNuevaPizza() { pizza = new Pizza(); }
- 
-	    public abstract void buildMasa();
-	    public abstract void buildSalsa();
-	    public abstract void buildRelleno();
-	}
+#### <i class="icon-refresh"></i> 
+	/** "Composite"*/
+	Programa
+        public abstract class Empresa{
+        protected static double costeUnitarioVehiculo = 5.0;protected int nVehiculos;`
+        public void agregaVehiculo(){nVehiculos = nVehiculos + 1;}`
+        public abstract double calculaCosteMantenimiento();`
+        public abstract boolean agregaFilial(Empresa filial);`
+ }
 ___
 #### <i class="icon-upload"></i> UML Diagrama
 
