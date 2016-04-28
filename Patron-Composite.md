@@ -40,16 +40,6 @@ ______________
         public abstract double calculaCosteMantenimiento();`
         public abstract boolean agregaFilial(Empresa filial);`
  }
-___
-#### <i class="icon-upload"></i> UML Diagrama
-
-## Programa
-public abstract class Empresa{
-protected static double costeUnitarioVehiculo = 5.0;protected int nVehiculos;`
-public void agregaVehiculo(){nVehiculos = nVehiculos + 1;}`
-public abstract double calculaCosteMantenimiento();`
-public abstract boolean agregaFilial(Empresa filial);`
- }
 
 public class EmpresaSinFilial extends Empresa
   {
@@ -97,6 +87,10 @@ public class EmpresaSinFilial extends Empresa
 
    }
  }
+___
+#### <i class="icon-upload"></i> 
+
+
 http://www.seas.es/blog/informatica/patrones-de-diseno-en-java-patron-composite/
 http://programacionsolida.com.ar/2012/03/patrones-de-diseno-estructurales.html
 http://rootear.com/desarrollo/patron-composite
