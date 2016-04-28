@@ -47,12 +47,12 @@ ___
 #### <i class="icon-upload"></i> UML Diagrama
 
 ## Programa
-`public abstract class Empresa{
+public abstract class Empresa{
 protected static double costeUnitarioVehiculo = 5.0;protected int nVehiculos;`
-`public void agregaVehiculo(){nVehiculos = nVehiculos + 1;}`
- `public abstract double calculaCosteMantenimiento();`
- `public abstract boolean agregaFilial(Empresa filial);`
- `}`
+public void agregaVehiculo(){nVehiculos = nVehiculos + 1;}`
+public abstract double calculaCosteMantenimiento();`
+public abstract boolean agregaFilial(Empresa filial);`
+ }
 
 public class EmpresaSinFilial extends Empresa
   {
