@@ -5,6 +5,8 @@ tal que si un objeto de la cadena no puede responder a la solicitud, puede
 transmitirla a su sucesor y así sucesivamente hasta que uno de los objetos 
 de la cadena responde.
 
+#Ejemplo
+
 Nos situamos en el marco de la venta de vehículos de ocasión. Cuando se
 muestra el catálogo de vehículos, el usuario puede solicitar una descripción 
 de uno de los vehículos a la venta. Si no se encuentra esta descripción, el 
