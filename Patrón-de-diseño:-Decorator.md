@@ -23,6 +23,10 @@ Se usa el patrón decorador cuando:
 * Decorador
 * Decorador concreto
 
+### App de Heroku
+
+[Aplicación en Heroku](https://patron-decorator.herokuapp.com/hello)
+
 ### Referencias
 
 _Gamma, Erich. Design patterns: elements of reusable object-oriented software. Pearson Education India, 1995._
