@@ -22,3 +22,9 @@ Se usa el patrón decorador cuando:
 * Componente concreto
 * Decorador
 * Decorador concreto
+
+### Referencias
+
+_Gamma, Erich. Design patterns: elements of reusable object-oriented software. Pearson Education India, 1995._
+
+_Freeman, Eric, et al. Head first design patterns. " O'Reilly Media, Inc.", 2004._
