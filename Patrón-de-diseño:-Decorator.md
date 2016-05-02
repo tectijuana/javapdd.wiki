@@ -14,6 +14,7 @@ Se usa el patrón decorador cuando:
 * La herencia no es viable.
 
 ## Estructura
+![Diagrama el patrón Decorator](http://mindwaresrl.com/wp-content/uploads/2015/10/diagrama_decorator.png)
 
 ## Participantes
 
