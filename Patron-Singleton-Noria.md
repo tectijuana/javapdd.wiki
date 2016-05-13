@@ -21,7 +21,7 @@ Sin embargo una clase que siga el patrón Singleton tiene la peculiaridad de que
 
 ![](http://www.arquitecturajava.com/wp-content/uploads/0039.gif)
 
-  import java.sql.*;
+** import java.sql.*;
 import java.util.HashMap;
 import java.util.ArrayList;
 import java.util.Map;
