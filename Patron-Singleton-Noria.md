@@ -16,3 +16,7 @@ El patrón singleton provee una única instancia global gracias a que:
 Sin embargo una clase que siga el patrón Singleton tiene la peculiaridad de que solo puede instanciar un único objeto .Este tipo de clases son habituales en temas como configurar parámetros generales de la aplicación ya que una vez instanciado el objeto los valores se mantienen y son compartidos  por toda la aplicación. Vamos a configurar una clase con el patrón Singleton, a esta clase la llamaremos Configurador.
 
 ![Singleton](http://www.arquitecturajava.com/wp-content/uploads/00111.gif)
+
+![](http://www.arquitecturajava.com/wp-content/uploads/00211.gif)
+
+![](http://www.arquitecturajava.com/wp-content/uploads/0039.gif)
