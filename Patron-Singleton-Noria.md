@@ -12,3 +12,5 @@ El patrón singleton provee una única instancia global gracias a que:
 * La propia clase es responsable de crear la única instancia.
 * Permite el acceso global a dicha instancia mediante un método de clase.
 * Declara el constructor de clase como privado para que no sea instanciable directamente.
+
+Sin embargo una clase que siga el patrón Singleton tiene la peculiaridad de que solo puede instanciar un único objeto .Este tipo de clases son habituales en temas como configurar parámetros generales de la aplicación ya que una vez instanciado el objeto los valores se mantienen y son compartidos  por toda la aplicación. Vamos a configurar una clase con el patrón Singleton, a esta clase la llamaremos Configurador.
