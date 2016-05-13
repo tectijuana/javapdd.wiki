@@ -8,6 +8,9 @@ La instrumentación del patrón puede ser delicada en programas con múltiples h
 
 Las situaciones más habituales de aplicación de este patrón son aquellas en las que dicha clase controla el acceso a un recurso físico único (como puede ser el ratón o un archivo abierto en modo exclusivo) o cuando cierto tipo de datos debe estar disponible para todos los demás objetos de la aplicación.
 
+### Diagrama UML
+![](http://4.bp.blogspot.com/-mmHtXLirrEY/U1jpDIr_jiI/AAAAAAAACL4/eW_nMjihd5Q/s320/singleton.png)
+
 El patrón singleton provee una única instancia global gracias a que:
 * La propia clase es responsable de crear la única instancia.
 * Permite el acceso global a dicha instancia mediante un método de clase.
@@ -21,6 +24,7 @@ Sin embargo una clase que siga el patrón Singleton tiene la peculiaridad de que
 
 ![](http://www.arquitecturajava.com/wp-content/uploads/0039.gif)
 
+## Código utilizado 
 #### <i class="icon-refresh"></i> 
     /** "Singleton" */ 
     import java.sql.*;
