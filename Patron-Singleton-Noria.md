@@ -27,86 +27,86 @@ Sin embargo una clase que siga el patrón Singleton tiene la peculiaridad de que
 ## Código utilizado 
 #### <i class="icon-refresh"></i> 
     /** "Singleton" */ 
-   import java.util.*;
-   public class DocumentacionEnBlanco extends Documentacion
-   {
-   private static DocumentacionEnBlanco _instance = null;
-   private DocumentacionEnBlanco()
-   {
-   documentos = new ArrayList<Documento>();
-   }
-   public static DocumentacionEnBlanco Instance()
-   {
-   if (_instance == null)
-   _instance = new DocumentacionEnBlanco();
-   return _instance;
-   }
+    import java.util.*;
+    public class DocumentacionEnBlanco extends Documentacion
+    {
+    private static DocumentacionEnBlanco _instance = null;
+    private DocumentacionEnBlanco()
+    {
+    documentos = new ArrayList<Documento>();
+    }
+    public static DocumentacionEnBlanco Instance()
+    {
+    if (_instance == null)
+    _instance = new DocumentacionEnBlanco();
+    return _instance;
+    }
 
-   }
+    }
 
-   public class Comercial 
-   {
-   protected String nombre;
-   protected String direccion;
-   protected String email;
-   private static Comercial _instance = null;
-   private Comercial(){}
-   public static Comercial Instance() 
-   {
-   if (_instance == null)
-   _instance = new Comercial();
-   return _instance;
-   }
-   public void visualiza()
-   {
-   System.out.println("Nombre: " + nombre);
-   System.out.println("Dirección: " + direccion);
-   System.out.println("Email: " + email);
-   }
-   public String getNombre()
-   {
-   return nombre;
-   }
-   public void setNombre(String nombre)
-   {
-   this.nombre = nombre;
-   }
-   public String getDireccion()
-   {
-   return direccion;
-   }
-   public void setDireccion(String direccion)
-   {
-   this.direccion = direccion;
-   }
-   public String getEmail()
-   {
-   return email;
-   }
-   public void setEmail(String email)
-   {
-   this.email = email; 
-   }
-   }
+    public class Comercial 
+    {
+    protected String nombre;
+    protected String direccion;
+    protected String email;
+    private static Comercial _instance = null;
+    private Comercial(){}
+    public static Comercial Instance() 
+    {
+    if (_instance == null)
+    _instance = new Comercial();
+    return _instance;
+    }
+    public void visualiza()
+    {
+    System.out.println("Nombre: " + nombre);
+    System.out.println("Dirección: " + direccion);
+    System.out.println("Email: " + email);
+    }
+    public String getNombre()
+    {
+    return nombre;
+    }
+    public void setNombre(String nombre)
+    {
+    this.nombre = nombre;
+    }
+    public String getDireccion()
+    {
+    return direccion;
+    }
+    public void setDireccion(String direccion)
+    {
+    this.direccion = direccion;
+    }
+    public String getEmail()
+    {
+    return email;
+    }
+    public void setEmail(String email)
+    {
+    this.email = email; 
+    }
+    }
 
-   public class TestComercial
-   {
-   public static void main(String[] args)
-   {   
-   // inicialización del comercial en el sistema
-   Comercial elComercial = Comercial.Instance();
-   elComercial.setNombre("Comercial Auto");
-   elComercial.setDireccion("Madrid");
-   elComercial.setEmail(comercial@comerciales.com");
-   // muestra el comercial del sistema
-   visualiza();
-   }
-   public static void visualiza()
-   {
-   Comercial elComercial = Comercial.Instance();
-   elComercial.visualiza();
-   } 
-   }
+    public class TestComercial
+    {
+    public static void main(String[] args)
+    {   
+    // inicialización del comercial en el sistema
+    Comercial elComercial = Comercial.Instance();
+    elComercial.setNombre("Comercial Auto");
+    elComercial.setDireccion("Madrid");
+    elComercial.setEmail(comercial@comerciales.com");
+    // muestra el comercial del sistema
+    visualiza();
+    }
+    public static void visualiza()
+    {
+    Comercial elComercial = Comercial.Instance();
+    elComercial.visualiza();
+    } 
+    }
 
 ___
 #### <i class="icon-upload"></i> 
